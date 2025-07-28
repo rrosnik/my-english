@@ -31,7 +31,7 @@
     "firebase": "^11.9.1",
     "formik": "^2.4.6",
     "localforage": "^1.10.0",
-    "match-sorter": "^8.0.3",
+    "match-sorter": "^8.1.0",
     "react": "^19.1.0",
     "react-bootstrap": "^2.10.10",
     "react-dom": "^19.1.0",
