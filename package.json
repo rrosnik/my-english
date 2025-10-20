@@ -90,7 +90,7 @@
     "jiti": "2.4.2",
     "nodemon": "^3.1.10",
     "nx": "21.2.1",
-    "playwright": "^1.53.1",
+    "playwright": "^1.56.1",
     "prettier": "^2.6.2",
     "react-refresh": "^0.10.0",
     "sass": "^1.89.2",
