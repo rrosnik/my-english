@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { urlContentExtractor } from '../services/urlContentExtractor';
-import { CardFormData, CardTypeEnum, LearningStatus, DifficultyLevel, ExtractionResult, ExtractedContent } from '@my-english/types';
+import { CardFormData, CardTypeEnum, LearningStatus, DifficultyLevel, ExtractionResult, ExtractedContent } from '@myglish/types';
 
 export interface UseUrlExtractionOptions {
   onSuccess?: (extractedData: CardFormData) => void;

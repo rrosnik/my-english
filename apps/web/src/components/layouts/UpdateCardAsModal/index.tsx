@@ -2,7 +2,7 @@ import React, { ForwardedRef } from 'react';
 import AddEnglishCardForm from '../../organisms/forms/AddEnglishCardForm';
 
 import './index.scss';
-import { EnglishCard } from '@my-english/types';
+import { EnglishCard } from '@myglish/types';
 
 type UpdateCardAsModalProps = {
   setName: (name: string) => void;

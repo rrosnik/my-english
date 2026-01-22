@@ -3,8 +3,8 @@
     "forceConsistentCasingInFileNames": true,
     "strict": true,
     "composite": true,
-    "module": "ESNext",
-    "moduleResolution": "Node",
+    "module": "es2022",
+    "moduleResolution": "bundler",
     "allowSyntheticDefaultImports": true
   },
   "include": ["vite.config.ts"]

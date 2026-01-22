@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { Card, Button, ButtonGroup, Container, Row, Col, ProgressBar, Badge } from 'react-bootstrap';
 import { Icon } from '@iconify/react';
 import firebase from '../../firebase';
-import { EnglishCard, ConfidenceLevel } from '@my-english/types';
+import { EnglishCard, ConfidenceLevel } from '@myglish/types';
 import Speaker from '../../components/molecules/Speaker';
 import CardActionsModal from '../../components/organisms/CardActionsModal';
 import ReviewStatsPanel from '../../components/organisms/ReviewStatsPanel';

@@ -1,4 +1,4 @@
-import { DifficultyLevel, PartOfSpeech, ExtractedContent, ExtractionResult, SUPPORTED_SITES } from '@my-english/types';
+import { DifficultyLevel, PartOfSpeech, ExtractedContent, ExtractionResult, SUPPORTED_SITES } from '@myglish/types';
 
 class URLContentExtractor {
   private corsProxy = 'https://api.allorigins.win/raw?url=';

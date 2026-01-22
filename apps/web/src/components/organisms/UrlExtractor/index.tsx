@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Form, Button, Alert, Spinner, InputGroup, Modal } from 'react-bootstrap';
 import { Icon } from '@iconify/react';
 import { useUrlExtraction } from '../../../hooks/useUrlExtraction';
-import { CardFormData } from '@my-english/types';
+import { CardFormData } from '@myglish/types';
 import './index.scss';
 
 interface UrlExtractorProps {

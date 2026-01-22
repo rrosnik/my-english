@@ -1,4 +1,4 @@
-import { ExtractedContent, DifficultyLevel, AIExtractionResult } from '@my-english/types';
+import { ExtractedContent, DifficultyLevel, AIExtractionResult } from '@myglish/types';
 
 // Enhanced extraction types for AI-powered extraction
 export interface AIExtractionOptions {
@@ -14,8 +14,8 @@ export class AIDataExtractor {
   private googleVisionApiKey: string | null = null;
 
   constructor() {
-    this.openAIApiKey = import.meta.env.VITE_OPENAI_API_KEY || null;
-    this.googleVisionApiKey = import.meta.env.VITE_GOOGLE_VISION_API_KEY || null;
+    // this.openAIApiKey = import.meta.env.VITE_OPENAI_API_KEY || null;
+    // this.googleVisionApiKey = import.meta.env.VITE_GOOGLE_VISION_API_KEY || null;
   }
 
   // Extract text and vocabulary from images using OCR + AI

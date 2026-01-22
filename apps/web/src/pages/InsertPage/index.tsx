@@ -6,7 +6,7 @@ import { ListGroup, Badge } from 'react-bootstrap';
 
 import AddEnglishCardForm from '../../components/organisms/forms/AddEnglishCardForm';
 import { useParams } from 'react-router-dom';
-import { EnglishCard } from '@my-english/types';
+import { EnglishCard } from '@myglish/types';
 
 const InsertPage = () => {
   const [update] = useState<number>();

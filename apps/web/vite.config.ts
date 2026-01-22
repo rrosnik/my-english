@@ -55,9 +55,8 @@ export default defineConfig({
     outDir: '../../dist/apps/web',
     emptyOutDir: true,
     reportCompressedSize: true,
-    commonjsOptions: {
-      transformMixedEsModules: true,
-    },
+    target: 'es2020',
+    sourcemap: 'hidden',
   },
 
   // test: {

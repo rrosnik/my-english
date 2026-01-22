@@ -1,6 +1,6 @@
 import { DocumentData, DocumentReference } from '@firebase/firestore';
 import firebase from '..';
-import { EnglishCard } from '@my-english/types';
+import { EnglishCard } from '@myglish/types';
 import { sortCards } from '../../utils/sorting';
 
 export const getCollections = () => {

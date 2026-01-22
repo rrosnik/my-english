@@ -4,7 +4,7 @@ import { InputGroup, Form, Button, Card, Row, Col, Tabs, Tab } from 'react-boots
 import { Icon } from '@iconify/react';
 import * as yup from 'yup';
 import firebase from '../../../../firebase';
-import { EnglishCard, CardFormData, CardTypeEnum, DifficultyLevel, PartOfSpeech, LearningStatus, UsageExample } from '@my-english/types';
+import { EnglishCard, CardFormData, CardTypeEnum, DifficultyLevel, PartOfSpeech, LearningStatus, UsageExample } from '@myglish/types';
 import Speaker from '../../../molecules/Speaker';
 import UrlExtractor from '../../UrlExtractor';
 import './index.scss';

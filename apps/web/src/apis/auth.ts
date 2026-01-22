@@ -1,4 +1,4 @@
-import { User } from '@firebase/auth-types';
+import { User } from '@firebase/auth';
 import firebase from '../firebase';
 import actions from '../redux/actions';
 import { UserType } from '../redux/reducers/userReducer';

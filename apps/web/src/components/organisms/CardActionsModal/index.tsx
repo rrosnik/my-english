@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Modal, Button, Tabs, Tab, ListGroup, Badge, Form, Row, Col } from 'react-bootstrap';
 import { Icon } from '@iconify/react';
-import { EnglishCard, UsageExample, ConfidenceLevel } from '@my-english/types';
+import { EnglishCard, UsageExample, ConfidenceLevel } from '@myglish/types';
 import Speaker from '../../molecules/Speaker';
 import UpdateCardAsModal from '../../layouts/UpdateCardAsModal';
 import './index.scss';

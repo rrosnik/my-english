@@ -1,4 +1,4 @@
-import { EnglishCard } from '@my-english/types';
+import { EnglishCard } from '@myglish/types';
 
 export const sortCards = (cards: Array<EnglishCard>): Array<EnglishCard> => {
   const date = new Date(Date.now());

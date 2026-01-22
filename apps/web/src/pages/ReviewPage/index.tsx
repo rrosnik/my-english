@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, Ref, useMemo } from 'react';
 import firebase from '../../firebase';
 import { Badge, Card, Container, Row, Col, Button } from 'react-bootstrap';
-import { CardTypeEnum, EnglishCard } from '@my-english/types';
+import { CardTypeEnum, EnglishCard } from '@myglish/types';
 import { useParams, useNavigate } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import { Icon } from '@iconify/react';

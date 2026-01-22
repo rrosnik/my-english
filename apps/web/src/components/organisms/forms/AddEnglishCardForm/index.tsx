@@ -2,7 +2,7 @@ import React from 'react';
 import { Formik } from 'formik';
 import { InputGroup, Form, Button, Card, Row } from 'react-bootstrap';
 import firebase from '../../../../firebase';
-import { EnglishCard, CardTypeEnum } from '@my-english/types';
+import { EnglishCard, CardTypeEnum } from '@myglish/types';
 import * as yup from 'yup';
 
 import './index.scss';

@@ -1,7 +1,7 @@
 import React from 'react';
 import type { Meta, StoryObj } from '@storybook/react';
 import EnhancedAddEnglishCardForm from './index';
-import { EnglishCard, CardTypeEnum, DifficultyLevel, PartOfSpeech, LearningStatus } from '@my-english/types';
+import { EnglishCard, CardTypeEnum, DifficultyLevel, PartOfSpeech, LearningStatus } from '@myglish/types';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './index.scss';
 

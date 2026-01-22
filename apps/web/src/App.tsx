@@ -22,7 +22,7 @@ function App() {
   } else
     return (
       <div className="App">
-        <RouterProvider router={router} fallbackElement={<h1>Loading ...</h1>} />
+        <RouterProvider router={router} />
       </div>
     );
 }

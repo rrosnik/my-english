@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
-import { aiDataExtractor, AIExtractionOptions, AIExtractionResult } from '../services/aiDataExtractor';
-import { ExtractedContent } from '../services/urlContentExtractor';
+import { aiDataExtractor, AIExtractionOptions } from '../services/aiDataExtractor';
+import { AIExtractionResult, ExtractedContent } from '@myglish/types';
 
 export interface UseAIExtractionOptions {
   onSuccess?: (extractedData: ExtractedContent, result: AIExtractionResult) => void;
@@ -42,7 +42,7 @@ export const useAIExtraction = (options: UseAIExtractionOptions = {}): UseAIExtr
         options.onError?.(errorMessage);
       }
     },
-    [options],
+    [options]
   );
 
   const extractFromImage = useCallback(
@@ -63,7 +63,7 @@ export const useAIExtraction = (options: UseAIExtractionOptions = {}): UseAIExtr
         setIsLoading(false);
       }
     },
-    [handleExtractionResult, options],
+    [handleExtractionResult, options]
   );
 
   const extractFromText = useCallback(
@@ -84,7 +84,7 @@ export const useAIExtraction = (options: UseAIExtractionOptions = {}): UseAIExtr
         setIsLoading(false);
       }
     },
-    [handleExtractionResult, options],
+    [handleExtractionResult, options]
   );
 
   const extractFromUrl = useCallback(
@@ -105,7 +105,7 @@ export const useAIExtraction = (options: UseAIExtractionOptions = {}): UseAIExtr
         setIsLoading(false);
       }
     },
-    [handleExtractionResult, options],
+    [handleExtractionResult, options]
   );
 
   const clearData = useCallback(() => {
