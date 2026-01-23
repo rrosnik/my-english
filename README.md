@@ -138,3 +138,15 @@ pnpm lint
 - [React Documentation](https://react.dev)
 - [Express.js Documentation](https://expressjs.com)
 - [pnpm Documentation](https://pnpm.io)
+
+## explanation of the architecure
+
+### schema/ validation and types
+
+there is a need to explain that this project has shared libs for types and schema/validation
+
+### Material UI
+
+I should add explanation that I am using material UI here along with emotion style
+
+### another ability that I should say here is that I have generated a static website using docusaurus
