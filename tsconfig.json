@@ -21,12 +21,18 @@
       "@myglish/types": [
         "libs/types/src/index.ts"
       ],
-      "@myglish/types/*": [
-        "libs/types/src/*"
-      ]
+      "@myglish/schema/*": [
+        "libs/schema/src/*"
+      ],
+      "@myglish/web-framework": [
+        "packages/web-framework/src/index.ts"
+      ],
+      "@myglish/web-framework/*": [
+        "packages/web-framework/src/*"
+      ],
     },
     "strict": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
   },
   "exclude": [
     "node_modules",
