@@ -25,10 +25,22 @@ packages:
 
 and so on.
 
+> instead of importing types in each file that I need those types I just deined the type package to the tsconfig so all the types were available in entire project
+
 ## Development stack
+
+- UI
+
+  - Material UI
+  - Storyybook
 
 - typescript
 - react
 - zod
 - nx
+- firebase:
+  - for storage
+  - authentication
+  - OAuth
+  - Push Notification
 - and so on

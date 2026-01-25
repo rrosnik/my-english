@@ -1,0 +1,12 @@
+{
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "name": "docs",
+    "targets": {
+        "start": {
+            "command": "pnpm run start",
+            "options": {
+                "cwd": "docs/dev"
+            }
+        }
+    }
+}
