@@ -1,11 +1,11 @@
 {
-  "name": "@my-english/types",
+  "name": "@myglish/types",
   "version": "1.0.0",
   "type": "module",
   "description": "Shared TypeScript types for My English Dictionary application",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "types": "./dist/src/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -29,8 +29,5 @@
     "english",
     "dictionary",
     "learning"
-  ],
-  "engines": {
-    "node": ">=18"
-  }
+  ]
 }
