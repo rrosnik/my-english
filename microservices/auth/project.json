@@ -1,0 +1,27 @@
+{
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "name": "auth",
+    "targets": {
+        "build": {
+            "command": "pnpm run build",
+            "options": {
+                "cwd": "microservices/auth"
+            }
+        },
+        "dev": {
+            "dependsOn": [
+                "build"
+            ],
+            "command": "pnpm run dev",
+            "options": {
+                "cwd": "microservices/auth"
+            }
+        },
+        "dev:watch": {
+            "command": "pnpm run dev:watch",
+            "options": {
+                "cwd": "microservices/auth"
+            }
+        }
+    }
+}

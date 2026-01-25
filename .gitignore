@@ -35,3 +35,4 @@ src/stories
 .github/instructions/nx.instructions.md
 vite.config.*.timestamp*
 vitest.config.*.timestamp*
+firebase-adminsdk.json
