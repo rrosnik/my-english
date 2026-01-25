@@ -18,24 +18,24 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@myglish/types": [
-        "libs/types/src/index.ts"
-      ],
       "@myglish/schema/*": [
         "libs/schema/src/*"
+      ],
+      "@myglish/types": [
+        "libs/types/src/index.ts"
       ],
       "@myglish/web-framework": [
         "packages/web-framework/src/index.ts"
       ],
       "@myglish/web-framework/*": [
         "packages/web-framework/src/*"
-      ],
+      ]
     },
     "strict": true,
-    "forceConsistentCasingInFileNames": true,
+    "forceConsistentCasingInFileNames": true
   },
   "exclude": [
     "node_modules",
     "tmp"
-  ]
+  ],
 }
