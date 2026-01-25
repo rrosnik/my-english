@@ -10,6 +10,7 @@ overrides:
   firebase-admin: ^13.6.0
   nodemon: ^3.1.11
   ts-node: ^10.9.1
+  tsconfig-paths: ^4.2.0
   zod: ^4.3.6
 
 importers:
@@ -289,19 +290,19 @@ importers:
         version: 4.10.0(@firebase/app@0.14.7)
       '@storybook/react':
         specifier: ^10.2.0
-        version: 10.2.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(storybook@9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8))(typescript@5.8.3)
+        version: 10.2.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)))(typescript@5.9.3)
 
   docs/dev:
     dependencies:
       '@docusaurus/core':
         specifier: 3.9.2
-        version: 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+        version: 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/preset-classic':
         specifier: 3.9.2
-        version: 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.1.8)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+        version: 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.2.9)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@mdx-js/react':
         specifier: ^3.0.0
-        version: 3.1.0(@types/react@19.1.8)(react@19.1.0)
+        version: 3.1.0(@types/react@19.2.9)(react@19.1.0)
       clsx:
         specifier: ^2.0.0
         version: 2.1.1
@@ -317,22 +318,16 @@ importers:
     devDependencies:
       '@docusaurus/module-type-aliases':
         specifier: 3.9.2
-        version: 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+        version: 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@docusaurus/tsconfig':
         specifier: 3.9.2
         version: 3.9.2
       '@docusaurus/types':
         specifier: 3.9.2
-        version: 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+        version: 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       typescript:
         specifier: ~5.6.2
         version: 5.6.3
-
-  libs/repositories/firebase:
-    dependencies:
-      firebase:
-        specifier: ^12.8.0
-        version: 12.8.0
 
   libs/schema:
     dependencies:
@@ -350,7 +345,7 @@ importers:
     dependencies:
       ts-node:
         specifier: ^10.9.1
-        version: 10.9.1(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/node@18.16.20)(typescript@5.8.3)
+        version: 10.9.1(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/node@18.16.20)(typescript@5.9.3)
       zod:
         specifier: ^4.3.6
         version: 4.3.6
@@ -372,6 +367,9 @@ packages:
 
   '@adobe/css-tools@4.4.3':
     resolution: {integrity: sha512-VQKMkwriZbaOgVCby1UDY/LDk5fIjhQicCvVPFqfe+69fWaPWydbWJ3wRt59/YzIwda1I81loas3oCoHxnqvdA==}
+
+  '@adobe/css-tools@4.4.4':
+    resolution: {integrity: sha512-Elp+iwUx5rN5+Y8xLt5/GRoG20WGoDCQ/1Fb+1LiGtvwbDavuSk0jhD/eZdckHAuzcDzccnkv+rEjyWfRx18gg==}
 
   '@algolia/abtesting@1.13.0':
     resolution: {integrity: sha512-Zrqam12iorp3FjiKMXSTpedGYznZ3hTEOAr2oCxI8tbF8bS1kQHClyDYNq/eV0ewMNLyFkgZVWjaS+8spsOYiQ==}
@@ -3709,6 +3707,10 @@ packages:
     resolution: {integrity: sha512-IteBhl4XqYNkM54f4ejhLRJiZNqcSCoXUOG2CPK7qbD322KjQozM4kHQOfkG2oln9b9HTYqs+Sae8vBATubxxA==}
     engines: {node: '>=14', npm: '>=6', yarn: '>=1'}
 
+  '@testing-library/jest-dom@6.9.1':
+    resolution: {integrity: sha512-zIcONa+hVtVSSep9UT3jZ5rizo2BsxgyDYU7WFD5eICBE7no3881HGeb/QkGfsJs6JTkY1aQhT7rIPC7e+0nnA==}
+    engines: {node: '>=14', npm: '>=6', yarn: '>=1'}
+
   '@testing-library/user-event@14.6.1':
     resolution: {integrity: sha512-vq7fv0rnt+QTXgPxr5Hjc210p6YKq2kmdziLgnsZGgLJ9e6VAShx1pACLuRjd/AS/sr7phAR58OIIpf0LlmQNw==}
     engines: {node: '>=12', npm: '>=6'}
@@ -3912,6 +3914,9 @@ packages:
 
   '@types/react@19.1.8':
     resolution: {integrity: sha512-AwAfQ2Wa5bCx9WP8nZL2uMZWod7J7/JSplxbTmBQ5ms6QpqNYm672H0Vu9ZVKVngQ+ii4R/byguVEUZQyeg44g==}
+
+  '@types/react@19.2.9':
+    resolution: {integrity: sha512-Lpo8kgb/igvMIPeNV2rsYKTgaORYdO1XGVZ4Qz3akwOj0ySGYMPlQWa8BaLn0G63D1aSaAQ5ldR06wCpChQCjA==}
 
   '@types/request@2.48.13':
     resolution: {integrity: sha512-FGJ6udDNUCjd19pp0Q3iTiDkwhYup7J8hpMW9c4k53NrccQFFWKRho6hvtPPEhnXWKvukfwAlB6DbDz4yhH5Gg==}
@@ -5133,6 +5138,9 @@ packages:
 
   csstype@3.1.3:
     resolution: {integrity: sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw==}
+
+  csstype@3.2.3:
+    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
   data-view-buffer@1.0.2:
     resolution: {integrity: sha512-EmKO5V3OLXh1rtK2wgXRansaK1/mtVdTUEiEI0W8RkvgT05kfxaH29PliLnpLP73yYO6142Q72QNa8Wx/A5CqQ==}
@@ -8515,6 +8523,11 @@ packages:
     peerDependencies:
       react: ^19.1.0
 
+  react-dom@19.2.3:
+    resolution: {integrity: sha512-yELu4WmLPw5Mr/lmeEpox5rw3RETacE++JgHqQzd2dg+YbJuat3jH4ingc+WPZhxaoFzdv9y33G+F7Nl5O0GBg==}
+    peerDependencies:
+      react: ^19.2.3
+
   react-fast-compare@2.0.4:
     resolution: {integrity: sha512-suNP+J1VU1MWFKcyt7RtjiSWUjvidmQSlqu+eHslq+342xCbGTYmC0mEhPCOHxlW0CywylOC1u2DFAT+bv4dBw==}
 
@@ -8613,6 +8626,10 @@ packages:
 
   react@19.1.0:
     resolution: {integrity: sha512-FS+XFBNvn3GTAWq26joslQgWNoFu08F4kl0J4CgdNKADkdSGXQyTCnKteIAJy96Br6YbpEU1LSzV5dYtjMkMDg==}
+    engines: {node: '>=0.10.0'}
+
+  react@19.2.3:
+    resolution: {integrity: sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA==}
     engines: {node: '>=0.10.0'}
 
   read-cache@1.0.0:
@@ -9024,6 +9041,9 @@ packages:
   scheduler@0.26.0:
     resolution: {integrity: sha512-NlHwttCI/l5gCPR3D1nNXtWABUmBwvZpEQiD4IXSbIDq8BzLIK/7Ir5gTFSGZDUu37K5cMNp0hFtzO38sC7gWA==}
 
+  scheduler@0.27.0:
+    resolution: {integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==}
+
   schema-dts@1.1.5:
     resolution: {integrity: sha512-RJr9EaCmsLzBX2NDiO5Z3ux2BVosNZN5jo0gWgsyKvxKIUL5R3swNvoorulAeL9kLB0iTSX7V6aokhla2m7xbg==}
 
@@ -9298,6 +9318,15 @@ packages:
 
   storybook@9.0.15:
     resolution: {integrity: sha512-r9hwcSMM3dq7dkMveaWFTosrmyHCL2FRrV3JOwVnVWraF6GtCgp2k+r4hsYtyp1bY3zdmK9e4KYzXsGs5q1h/Q==}
+    hasBin: true
+    peerDependencies:
+      prettier: ^2 || ^3
+    peerDependenciesMeta:
+      prettier:
+        optional: true
+
+  storybook@9.1.17:
+    resolution: {integrity: sha512-kfr6kxQAjA96ADlH6FMALJwJ+eM80UqXy106yVHNgdsAP/CdzkkicglRAhZAvUycXK9AeadF6KZ00CWLtVMN4w==}
     hasBin: true
     peerDependencies:
       prettier: ^2 || ^3
@@ -9770,6 +9799,11 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
   unbox-primitive@1.1.0:
     resolution: {integrity: sha512-nWJ91DjeOkej/TA8pXQ3myruKpKEYgqvpw9lz4OPHj/NWFNluYrjbz9j01CJ8yKQd2g4jFoOkINCTW2I5LEEyw==}
     engines: {node: '>= 0.4'}
@@ -10175,6 +10209,7 @@ packages:
   whatwg-encoding@2.0.0:
     resolution: {integrity: sha512-p41ogyeMUrw3jWclHWTQg1k05DSVXPLcVxRTYsXUk+ZooOCZLcoYgPZ/HL/D/N+uQPOtcp1me1WhBEaX02mhWg==}
     engines: {node: '>=12'}
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-url@5.0.0:
     resolution: {integrity: sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==}
@@ -10326,6 +10361,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.19.0:
+    resolution: {integrity: sha512-blAT2mjOEIi0ZzruJfIhb3nps74PRWTCz1IjglWEEpQl5XS/UNama6u2/rjFkDDouqr4L67ry+1aGIALViWjDg==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   xdg-basedir@5.1.0:
     resolution: {integrity: sha512-GCPAHLvrIH13+c0SuacwvRYj2SxJXQ4kaVTT5xgL3kPrz56XxkF21IGhjSE1+W0aw7gpBWRGXLCPnPby6lSpmQ==}
     engines: {node: '>=12'}
@@ -10391,6 +10438,8 @@ snapshots:
   '@adobe/css-tools@4.3.3': {}
 
   '@adobe/css-tools@4.4.3': {}
+
+  '@adobe/css-tools@4.4.4': {}
 
   '@algolia/abtesting@1.13.0':
     dependencies:
@@ -12800,24 +12849,24 @@ snapshots:
 
   '@discoveryjs/json-ext@0.5.7': {}
 
-  '@docsearch/core@4.5.3(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@docsearch/core@4.5.3(@types/react@19.2.9)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     optionalDependencies:
-      '@types/react': 19.1.8
+      '@types/react': 19.2.9
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
 
   '@docsearch/css@4.5.3': {}
 
-  '@docsearch/react@4.5.3(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@docsearch/react@4.5.3(@types/react@19.2.9)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
-      '@docsearch/core': 4.5.3(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@docsearch/core': 4.5.3(@types/react@19.2.9)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@docsearch/css': 4.5.3
     optionalDependencies:
-      '@types/react': 19.1.8
+      '@types/react': 19.2.9
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
 
-  '@docusaurus/babel@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/babel@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
       '@babel/core': 7.28.6
       '@babel/generator': 7.28.6
@@ -12830,7 +12879,7 @@ snapshots:
       '@babel/runtime-corejs3': 7.28.6
       '@babel/traverse': 7.28.6
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       babel-plugin-dynamic-import-node: 2.3.3
       fs-extra: 11.3.3
       tslib: 2.8.1
@@ -12843,14 +12892,14 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/bundler@3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/bundler@3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
       '@babel/core': 7.28.6
-      '@docusaurus/babel': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/babel': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@docusaurus/cssnano-preset': 3.9.2
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       babel-loader: 9.2.1(@babel/core@7.28.6)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
       clean-css: 5.3.3
       copy-webpack-plugin: 11.0.0(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
@@ -12884,16 +12933,16 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/core@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/core@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/babel': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/bundler': 3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/babel': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/bundler': 3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@mdx-js/react': 3.1.0(@types/react@19.1.8)(react@19.1.0)
+      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@mdx-js/react': 3.1.0(@types/react@19.2.9)(react@19.1.0)
       boxen: 6.2.1
       chalk: 4.1.2
       chokidar: 3.6.0
@@ -12929,7 +12978,7 @@ snapshots:
       update-notifier: 6.0.2
       webpack: 5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)
       webpack-bundle-analyzer: 4.10.2
-      webpack-dev-server: 5.2.2(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
+      webpack-dev-server: 5.2.2(webpack-cli@5.1.4)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
       webpack-merge: 6.0.1
     transitivePeerDependencies:
       - '@docusaurus/faster'
@@ -12960,11 +13009,11 @@ snapshots:
       chalk: 4.1.2
       tslib: 2.8.1
 
-  '@docusaurus/mdx-loader@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/mdx-loader@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@mdx-js/mdx': 3.1.1
       '@slorber/remark-comment': 1.0.0
       escape-html: 1.0.3
@@ -12995,9 +13044,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/module-type-aliases@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/module-type-aliases@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@types/history': 4.7.11
       '@types/react': 19.1.8
       '@types/react-router-config': 5.0.11
@@ -13013,17 +13062,17 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/plugin-content-blog@3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-content-blog@3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       cheerio: 1.0.0-rc.12
       feed: 4.2.2
       fs-extra: 11.3.3
@@ -13054,17 +13103,17 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/module-type-aliases': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/module-type-aliases': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@types/react-router-config': 5.0.11
       combine-promises: 1.2.0
       fs-extra: 11.3.3
@@ -13094,13 +13143,13 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-content-pages@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-content-pages@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       fs-extra: 11.3.3
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
@@ -13124,12 +13173,12 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-css-cascade-layers@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-css-cascade-layers@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       tslib: 2.8.1
     transitivePeerDependencies:
       - '@docusaurus/faster'
@@ -13151,11 +13200,11 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-debug@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-debug@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       fs-extra: 11.3.3
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
@@ -13179,11 +13228,11 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-google-analytics@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-google-analytics@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
       tslib: 2.8.1
@@ -13205,11 +13254,11 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-google-gtag@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-google-gtag@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@types/gtag.js': 0.0.12
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
@@ -13232,11 +13281,11 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-google-tag-manager@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-google-tag-manager@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
       tslib: 2.8.1
@@ -13258,14 +13307,14 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-sitemap@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-sitemap@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       fs-extra: 11.3.3
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
@@ -13289,12 +13338,12 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/plugin-svgr@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/plugin-svgr@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@svgr/core': 8.1.0(typescript@5.6.3)
       '@svgr/webpack': 8.1.0(typescript@5.6.3)
       react: 19.1.0
@@ -13319,23 +13368,23 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/preset-classic@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.1.8)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/preset-classic@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.2.9)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-blog': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-pages': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-css-cascade-layers': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-debug': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-google-analytics': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-google-gtag': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-google-tag-manager': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-sitemap': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-svgr': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-classic': 3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.1.8)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-search-algolia': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.1.8)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-blog': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-pages': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-css-cascade-layers': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-debug': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-google-analytics': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-google-gtag': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-google-tag-manager': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-sitemap': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-svgr': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/theme-classic': 3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.2.9)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/theme-search-algolia': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.2.9)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
     transitivePeerDependencies:
@@ -13363,22 +13412,22 @@ snapshots:
       '@types/react': 19.1.8
       react: 19.1.0
 
-  '@docusaurus/theme-classic@3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.1.8)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/theme-classic@3.9.2(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.2.9)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/module-type-aliases': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-blog': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-pages': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/module-type-aliases': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-blog': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-pages': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@docusaurus/theme-translations': 3.9.2
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@mdx-js/react': 3.1.0(@types/react@19.1.8)(react@19.1.0)
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@mdx-js/react': 3.1.0(@types/react@19.2.9)(react@19.1.0)
       clsx: 2.1.1
       infima: 0.2.0-alpha.45
       lodash: 4.17.21
@@ -13410,13 +13459,13 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@docusaurus/theme-common@3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/theme-common@3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/module-type-aliases': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/mdx-loader': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/module-type-aliases': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@types/history': 4.7.11
       '@types/react': 19.1.8
       '@types/react-router-config': 5.0.11
@@ -13434,16 +13483,16 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/theme-search-algolia@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.1.8)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/theme-search-algolia@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/react@19.2.9)(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)':
     dependencies:
-      '@docsearch/react': 4.5.3(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docsearch/react': 4.5.3(@types/react@19.2.9)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.1.8)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/plugin-content-docs': 3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4)
+      '@docusaurus/theme-common': 3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0))(@rspack/core@1.4.2(@swc/helpers@0.5.17))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(typescript@5.6.3)(webpack-cli@5.1.4))(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       '@docusaurus/theme-translations': 3.9.2
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-validation': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       algoliasearch: 5.47.0
       algoliasearch-helper: 3.27.0(algoliasearch@5.47.0)
       clsx: 2.1.1
@@ -13481,7 +13530,7 @@ snapshots:
 
   '@docusaurus/tsconfig@3.9.2': {}
 
-  '@docusaurus/types@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/types@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
       '@mdx-js/mdx': 3.1.1
       '@types/history': 4.7.11
@@ -13502,9 +13551,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/utils-common@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/utils-common@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       tslib: 2.8.1
     transitivePeerDependencies:
       - '@swc/core'
@@ -13515,11 +13564,11 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/utils-validation@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/utils-validation@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/utils': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       fs-extra: 11.3.3
       joi: 17.13.3
       js-yaml: 4.1.0
@@ -13534,11 +13583,11 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@docusaurus/utils@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))':
+  '@docusaurus/utils@3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)':
     dependencies:
       '@docusaurus/logger': 3.9.2
-      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
-      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))
+      '@docusaurus/types': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
+      '@docusaurus/utils-common': 3.9.2(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(webpack-cli@5.1.4)
       escape-string-regexp: 4.0.0
       execa: 5.1.1
       file-loader: 6.2.0(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
@@ -14499,6 +14548,12 @@ snapshots:
       '@types/react': 19.1.8
       react: 19.1.0
 
+  '@mdx-js/react@3.1.0(@types/react@19.2.9)(react@19.1.0)':
+    dependencies:
+      '@types/mdx': 2.0.13
+      '@types/react': 19.2.9
+      react: 19.1.0
+
   '@modern-js/node-bundle-require@2.67.6':
     dependencies:
       '@modern-js/utils': 2.67.6
@@ -15255,7 +15310,7 @@ snapshots:
       tsconfig-paths-webpack-plugin: 4.0.0
       tslib: 2.8.1
       webpack: 5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)
-      webpack-dev-server: 5.2.2(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
+      webpack-dev-server: 5.2.2(webpack-cli@5.1.4)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
       webpack-node-externals: 3.0.0
       webpack-subresource-integrity: 5.1.0(html-webpack-plugin@5.6.6(@rspack/core@1.4.2(@swc/helpers@0.5.17))(webpack@5.99.9))(webpack@5.99.9)
     transitivePeerDependencies:
@@ -15384,7 +15439,7 @@ snapshots:
       webpack: 5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)
     optionalDependencies:
       type-fest: 4.41.0
-      webpack-dev-server: 5.2.2(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
+      webpack-dev-server: 5.2.2(webpack-cli@5.1.4)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
 
   '@pnpm/config.env-replace@1.1.0': {}
 
@@ -15740,11 +15795,11 @@ snapshots:
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
 
-  '@storybook/react-dom-shim@10.2.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(storybook@9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8))':
+  '@storybook/react-dom-shim@10.2.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)))':
     dependencies:
-      react: 19.1.0
-      react-dom: 19.1.0(react@19.1.0)
-      storybook: 9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8)
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      storybook: 9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0))
 
   '@storybook/react-dom-shim@9.0.15(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(storybook@9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8))':
     dependencies:
@@ -15772,16 +15827,16 @@ snapshots:
       - supports-color
       - typescript
 
-  '@storybook/react@10.2.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(storybook@9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8))(typescript@5.8.3)':
+  '@storybook/react@10.2.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)))(typescript@5.9.3)':
     dependencies:
       '@storybook/global': 5.0.0
-      '@storybook/react-dom-shim': 10.2.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(storybook@9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8))
-      react: 19.1.0
+      '@storybook/react-dom-shim': 10.2.0(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(storybook@9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)))
+      react: 19.2.3
       react-docgen: 8.0.2
-      react-dom: 19.1.0(react@19.1.0)
-      storybook: 9.0.15(@testing-library/dom@10.4.0)(prettier@2.8.8)
+      react-dom: 19.2.3(react@19.2.3)
+      storybook: 9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0))
     optionalDependencies:
-      typescript: 5.8.3
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -16035,6 +16090,15 @@ snapshots:
       lodash: 4.17.21
       redent: 3.0.0
 
+  '@testing-library/jest-dom@6.9.1':
+    dependencies:
+      '@adobe/css-tools': 4.4.4
+      aria-query: 5.3.2
+      css.escape: 1.5.1
+      dom-accessibility-api: 0.6.3
+      picocolors: 1.1.1
+      redent: 3.0.0
+
   '@testing-library/user-event@14.6.1(@testing-library/dom@10.4.0)':
     dependencies:
       '@testing-library/dom': 10.4.0
@@ -16260,6 +16324,10 @@ snapshots:
   '@types/react@19.1.8':
     dependencies:
       csstype: 3.1.3
+
+  '@types/react@19.2.9':
+    dependencies:
+      csstype: 3.2.3
 
   '@types/request@2.48.13':
     dependencies:
@@ -16487,6 +16555,14 @@ snapshots:
     optionalDependencies:
       vite: 5.4.19(@types/node@18.16.20)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)
 
+  '@vitest/mocker@3.2.4(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0))':
+    dependencies:
+      '@vitest/spy': 3.2.4
+      estree-walker: 3.0.3
+      magic-string: 0.30.17
+    optionalDependencies:
+      vite: 5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)
+
   '@vitest/pretty-format@3.2.4':
     dependencies:
       tinyrainbow: 2.0.0
@@ -16615,7 +16691,7 @@ snapshots:
       webpack: 5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9)
     optionalDependencies:
-      webpack-dev-server: 5.2.2(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
+      webpack-dev-server: 5.2.2(webpack-cli@5.1.4)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
 
   '@xtuc/ieee754@1.2.0': {}
 
@@ -17774,6 +17850,8 @@ snapshots:
       css-tree: 2.2.1
 
   csstype@3.1.3: {}
+
+  csstype@3.2.3: {}
 
   data-view-buffer@1.0.2:
     dependencies:
@@ -19145,7 +19223,7 @@ snapshots:
 
   history@4.10.1:
     dependencies:
-      '@babel/runtime': 7.28.6
+      '@babel/runtime': 7.27.6
       loose-envify: 1.4.0
       resolve-pathname: 3.0.0
       tiny-invariant: 1.3.3
@@ -22110,6 +22188,11 @@ snapshots:
       react: 19.1.0
       scheduler: 0.26.0
 
+  react-dom@19.2.3(react@19.2.3):
+    dependencies:
+      react: 19.2.3
+      scheduler: 0.27.0
+
   react-fast-compare@2.0.4: {}
 
   react-fast-compare@3.2.2: {}
@@ -22217,6 +22300,8 @@ snapshots:
       react-dom: 19.1.0(react@19.1.0)
 
   react@19.1.0: {}
+
+  react@19.2.3: {}
 
   read-cache@1.0.0:
     dependencies:
@@ -22706,6 +22791,8 @@ snapshots:
 
   scheduler@0.26.0: {}
 
+  scheduler@0.27.0: {}
+
   schema-dts@1.1.5: {}
 
   schema-utils@3.3.0:
@@ -23036,6 +23123,30 @@ snapshots:
       - bufferutil
       - supports-color
       - utf-8-validate
+
+  storybook@9.1.17(@testing-library/dom@10.4.0)(prettier@2.8.8)(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0)):
+    dependencies:
+      '@storybook/global': 5.0.0
+      '@testing-library/jest-dom': 6.9.1
+      '@testing-library/user-event': 14.6.1(@testing-library/dom@10.4.0)
+      '@vitest/expect': 3.2.4
+      '@vitest/mocker': 3.2.4(vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0))
+      '@vitest/spy': 3.2.4
+      better-opn: 3.0.2
+      esbuild: 0.27.2
+      esbuild-register: 3.6.0(esbuild@0.27.2)
+      recast: 0.23.11
+      semver: 7.7.3
+      ws: 8.19.0
+    optionalDependencies:
+      prettier: 2.8.8
+    transitivePeerDependencies:
+      - '@testing-library/dom'
+      - bufferutil
+      - msw
+      - supports-color
+      - utf-8-validate
+      - vite
 
   stream-events@1.0.5:
     dependencies:
@@ -23438,6 +23549,26 @@ snapshots:
     optionalDependencies:
       '@swc/core': 1.5.29(@swc/helpers@0.5.17)
 
+  ts-node@10.9.1(@swc/core@1.5.29(@swc/helpers@0.5.17))(@types/node@18.16.20)(typescript@5.9.3):
+    dependencies:
+      '@cspotcode/source-map-support': 0.8.1
+      '@tsconfig/node10': 1.0.11
+      '@tsconfig/node12': 1.0.11
+      '@tsconfig/node14': 1.0.3
+      '@tsconfig/node16': 1.0.4
+      '@types/node': 18.16.20
+      acorn: 8.15.0
+      acorn-walk: 8.3.4
+      arg: 4.1.3
+      create-require: 1.1.1
+      diff: 4.0.2
+      make-error: 1.3.6
+      typescript: 5.9.3
+      v8-compile-cache-lib: 3.0.1
+      yn: 3.1.1
+    optionalDependencies:
+      '@swc/core': 1.5.29(@swc/helpers@0.5.17)
+
   tsconfig-paths-webpack-plugin@4.0.0:
     dependencies:
       chalk: 4.1.2
@@ -23527,6 +23658,8 @@ snapshots:
   typescript@5.6.3: {}
 
   typescript@5.8.3: {}
+
+  typescript@5.9.3: {}
 
   unbox-primitive@1.1.0:
     dependencies:
@@ -23768,6 +23901,21 @@ snapshots:
       stylus: 0.64.0
       terser: 5.46.0
 
+  vite@5.4.19(@types/node@22.19.7)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0):
+    dependencies:
+      esbuild: 0.27.2
+      postcss: 8.5.6
+      rollup: 4.44.1
+    optionalDependencies:
+      '@types/node': 22.19.7
+      fsevents: 2.3.3
+      less: 4.1.3
+      sass: 1.89.2
+      sass-embedded: 1.89.2
+      stylus: 0.64.0
+      terser: 5.46.0
+    optional: true
+
   vitest@3.2.4(@types/debug@4.1.12)(@types/node@18.16.20)(@vitest/browser@3.2.4)(@vitest/ui@3.2.4)(less@4.1.3)(sass-embedded@1.89.2)(sass@1.89.2)(stylus@0.64.0)(terser@5.46.0):
     dependencies:
       '@types/chai': 5.2.2
@@ -23875,7 +24023,7 @@ snapshots:
       webpack: 5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)
       webpack-merge: 5.10.0
     optionalDependencies:
-      webpack-dev-server: 5.2.2(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
+      webpack-dev-server: 5.2.2(webpack-cli@5.1.4)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4))
 
   webpack-dev-middleware@7.4.2(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)):
     dependencies:
@@ -23888,7 +24036,7 @@ snapshots:
     optionalDependencies:
       webpack: 5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)
 
-  webpack-dev-server@5.2.2(webpack-cli@5.1.4(webpack-dev-server@5.2.2)(webpack@5.99.9))(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)):
+  webpack-dev-server@5.2.2(webpack-cli@5.1.4)(webpack@5.99.9(@swc/core@1.5.29(@swc/helpers@0.5.17))(esbuild@0.27.2)(webpack-cli@5.1.4)):
     dependencies:
       '@types/bonjour': 3.5.13
       '@types/connect-history-api-fallback': 1.5.4
@@ -24226,6 +24374,8 @@ snapshots:
   ws@8.18.0: {}
 
   ws@8.18.3: {}
+
+  ws@8.19.0: {}
 
   xdg-basedir@5.1.0: {}
 
