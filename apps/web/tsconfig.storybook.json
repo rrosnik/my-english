@@ -28,7 +28,8 @@
     ".storybook/*.ts",
     "src/components/organisms/forms/EnhancedAddEnglishCardForm/index.stories.tsx.back",
     "src/**/*.tsx",
-    "src/**/*.ts"
+    "src/**/*.ts",
+    ".storybook/preview.tsx"
   ],
   "files": [
     "../../node_modules/@nx/react/typings/styled-jsx.d.ts",

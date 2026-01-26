@@ -19,7 +19,13 @@
     "build-storybook": "nx build-storybook web"
   },
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
     "@firebase/firestore": "^4.10.0",
-    "@storybook/react": "^10.2.0"
+    "@mui/material": "^7.3.7",
+    "@storybook/react": "^10.2.0",
+    "@storybook/react-vite": "10.2.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   }
 }
