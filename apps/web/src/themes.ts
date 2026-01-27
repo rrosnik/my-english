@@ -1,18 +1,12 @@
-import { createTheme } from '@mui/material';
+import { createTheme, responsiveFontSizes } from '@mui/material';
 
-export const lightTheme = createTheme({
+const baseTheme = createTheme({
   palette: {
-    mode: 'light',
+    mode: 'dark',
     primary: {
-      main: '#FF008A',
+      main: '#FF0A8A',
       light: '#FF4DB2',
       dark: '#C6006B',
-      contrastText: '#FFFFFF',
-    },
-    secondary: {
-      main: '#6C2BD9',
-      light: '#9A6DF0',
-      dark: '#4A1CA3',
       contrastText: '#FFFFFF',
     },
     background: {
@@ -24,4 +18,41 @@ export const lightTheme = createTheme({
       secondary: '#5F6368',
     },
   },
+  typography: {
+    fontWeightLight: 300,
+    fontWeightRegular: 400,
+    fontWeightMedium: 500,
+    fontWeightBold: 600,
+    h1: { fontSize: '2.5rem', lineHeight: 1.2, fontWeight: 600, letterSpacing: '-0.02em' },
+    h2: { fontSize: '2rem', lineHeight: 1.25, fontWeight: 600, letterSpacing: '-0.015em' },
+    h3: { fontSize: '1.75rem', lineHeight: 1.3, fontWeight: 600, letterSpacing: '-0.01em' },
+    h4: { fontSize: '1.5rem', lineHeight: 1.35, fontWeight: 500 },
+    h5: { fontSize: '1.25rem', lineHeight: 1.4, fontWeight: 500 },
+    h6: { fontSize: '1.125rem', lineHeight: 1.4, fontWeight: 500 },
+    body1: {
+      fontSize: '1rem',
+      lineHeight: 1.6,
+    },
+    body2: {
+      fontSize: '0.875rem',
+      lineHeight: 1.5,
+    },
+    button: {
+      textTransform: 'none',
+      fontWeight: 500,
+      fontSize: '0.875rem',
+      letterSpacing: '0.02em',
+    },
+  },
+
+  components: {
+    MuiButton: {
+      defaultProps: {
+        variant: 'contained',
+      },
+    },
+    MuiInput: {},
+  },
 });
+
+export const mainTheme = responsiveFontSizes(baseTheme);
