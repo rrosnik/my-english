@@ -2,7 +2,7 @@ import { createTheme, responsiveFontSizes } from '@mui/material';
 
 const baseTheme = createTheme({
   palette: {
-    mode: 'dark',
+    mode: 'light',
     primary: {
       main: '#FF0A8A',
       light: '#FF4DB2',
