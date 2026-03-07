@@ -1,4 +1,6 @@
+import path from 'path';
 import type { StorybookConfig } from '@storybook/react-vite';
+import { fileURLToPath } from 'node:url';
 
 const config: StorybookConfig = {
   stories: ['../src/**/*.@(mdx|stories.@(js|jsx|ts|tsx))'],
@@ -7,7 +9,7 @@ const config: StorybookConfig = {
     name: '@storybook/react-vite',
     options: {
       builder: {
-        viteConfigPath: 'apps/web/vite.config.ts',
+        viteConfigPath: path.resolve(fileURLToPath(import.meta.url), '../../vite.config.ts'),
       },
     },
   },

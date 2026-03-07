@@ -15,7 +15,9 @@
     "lint": "nx run-many -t lint",
     "test": "nx run-many -t test",
     "prettier": "prettier --write .",
-    "graph": "nx graph"
+    "graph": "nx graph",
+    "storybook:dev": "nx storybook web",
+    "docs:dev": "nx start docs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
