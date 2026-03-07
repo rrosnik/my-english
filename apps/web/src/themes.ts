@@ -1,23 +1,64 @@
 import { createTheme, responsiveFontSizes } from '@mui/material';
 
 const baseTheme = createTheme({
-  palette: {
-    mode: 'light',
-    primary: {
-      main: '#FF0A8A',
-      light: '#FF4DB2',
-      dark: '#C6006B',
-      contrastText: '#FFFFFF',
+  colorSchemes: {
+    dark: {
+      palette: {
+        primary: {
+          main: '#FF0A8A',
+          light: '#FF4DB2',
+          dark: '#C6006B',
+          contrastText: '#FFFFFF',
+        },
+        text: {
+          primary: '#ffffff',
+          secondary: '#99a3af',
+          disabled: '#474646',
+        },
+        background: {
+          default: '#2b2b2b',
+          paper: '#FFFFFF',
+        },
+      },
     },
-    background: {
-      default: '#FAFAFA',
-      paper: '#FFFFFF',
-    },
-    text: {
-      primary: '#1A1A1A',
-      secondary: '#5F6368',
+    light: {
+      palette: {
+        primary: {
+          main: '#FF0A8A',
+          light: '#FF4DB2',
+          dark: '#C6006B',
+          contrastText: '#FFFFFF',
+        },
+        background: {
+          default: '#FAFAFA',
+          paper: '#FFFFFF',
+        },
+        text: {
+          primary: '#1A1A1A',
+          secondary: '#53585e',
+          disabled: '#aaaaaa',
+        },
+      },
     },
   },
+  // palette: {
+  //   mode: 'light',
+  //   primary: {
+  //     main: '#FF0A8A',
+  //     light: '#FF4DB2',
+  //     dark: '#C6006B',
+  //     contrastText: '#FFFFFF',
+  //   },
+  //   text: {
+  //     primary: '#1A1A1A',
+  //     secondary: '#53585e',
+  //     disabled: '#aaaaaa',
+  //   },
+  //   background: {
+  //     default: '#FAFAFA',
+  //     paper: '#FFFFFF',
+  //   },
+  // },
   typography: {
     fontWeightLight: 300,
     fontWeightRegular: 400,
@@ -51,7 +92,29 @@ const baseTheme = createTheme({
         variant: 'contained',
       },
     },
-    MuiInput: {},
+    MuiInputLabel: {
+      styleOverrides: {
+        root: {
+          fontSize: '0.75rem',
+        },
+      },
+    },
+    MuiOutlinedInput: {
+      styleOverrides: {
+        root: {
+          fontSize: '0.75rem',
+        },
+        input: {
+          paddingTop: '0.5rem',
+          paddingBottom: '0.5rem',
+          paddingLeft: '0.5rem',
+          paddingRight: '0.5rem',
+        },
+      },
+    },
+    MuiLink: {
+      defaultProps: {},
+    },
   },
 });
 
