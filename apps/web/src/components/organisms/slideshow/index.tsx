@@ -2,11 +2,6 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import styled from '@emotion/styled';
 import { Typography } from '@mui/material';
 
-type SlideshowProps = {
-  imageSources: string[];
-  interval?: number; // in milliseconds
-};
-
 //
 const Container = styled.section`
   position: relative;
@@ -73,7 +68,7 @@ const Controls = styled.div`
 
 const SlideProgressBar = styled.button<{ interval: number }>`
   --progress-width: 3rem;
-  --progress-height: 0.5rem;
+  --progress-height: 0.25rem;
   --progress-radius: 0.1rem;
   --progress-duration: ${(props) => props.interval}ms;
 
@@ -110,6 +105,11 @@ const SlideProgressBar = styled.button<{ interval: number }>`
     }
   }
 `;
+
+type SlideshowProps = {
+  imageSources: string[];
+  interval?: number; // in milliseconds
+};
 
 const Slideshow: React.FC<SlideshowProps> = (props) => {
   const intervalIdRef = useRef<NodeJS.Timer | null>(null);

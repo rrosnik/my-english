@@ -17,7 +17,7 @@ const baseTheme = createTheme({
         },
         background: {
           default: '#2b2b2b',
-          paper: '#FFFFFF',
+          paper: '#2b2638',
         },
       },
     },
@@ -95,21 +95,21 @@ const baseTheme = createTheme({
     MuiInputLabel: {
       styleOverrides: {
         root: {
-          fontSize: '0.75rem',
+          // fontSize: '0.75rem',
         },
       },
     },
     MuiOutlinedInput: {
       styleOverrides: {
-        root: {
-          fontSize: '0.75rem',
-        },
-        input: {
-          paddingTop: '0.5rem',
-          paddingBottom: '0.5rem',
-          paddingLeft: '0.5rem',
-          paddingRight: '0.5rem',
-        },
+        // root: {
+        //   fontSize: '0.75rem',
+        // },
+        // input: {
+        //   paddingTop: '0.5rem',
+        //   paddingBottom: '0.5rem',
+        //   paddingLeft: '0.5rem',
+        //   paddingRight: '0.5rem',
+        // },
       },
     },
     MuiLink: {

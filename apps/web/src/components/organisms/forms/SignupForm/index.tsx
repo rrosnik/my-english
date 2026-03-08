@@ -14,11 +14,23 @@ import SvgIcon_LinkedIn_colored from '../../../atoms/icons/svgs/linkedIn_colored
 
 const Container = styled.section`
   padding: 2rem;
+  container-type: inline-size;
+  container-name: signup;
+
+  @container signup (width <= 25rem) {
+    & #lname-grid-container,
+    & #fname-grid-container {
+      flex-basis: 100%;
+    }
+  }
+
+  @media (width <= 28rem) {
+    padding: 0.5rem;
+  }
 `;
 
 type SignupFormProps = {
-  name: string;
-  // nothing
+  adasD?: string;
 };
 
 const SignupForm: React.FC<SignupFormProps> = (_props) => {
@@ -37,10 +49,10 @@ const SignupForm: React.FC<SignupFormProps> = (_props) => {
         <div aria-live="assertive" role="alert"></div>
         <Grid container gap="1rem">
           <Grid container size={12} gap="1rem">
-            <Grid size={6} flex={1}>
+            <Grid id="fname-grid-container" size={6} flex={1}>
               <TextField label="First Name" autoComplete="given-name" fullWidth />
             </Grid>
-            <Grid size={6} flex={1}>
+            <Grid id="lname-grid-container" size={6} flex={1}>
               <TextField label="Last Name" autoComplete="family-name" fullWidth />
             </Grid>
           </Grid>

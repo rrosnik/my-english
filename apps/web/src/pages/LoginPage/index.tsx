@@ -1,101 +1,67 @@
-import React from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import 'firebase/compat/auth';
-import { Button, Card, Container, Form } from 'react-bootstrap';
-
-import { Formik } from 'formik';
-import * as yup from 'yup';
 
 import './index.scss';
-import apis from '../../apis';
-import { Link } from 'react-router-dom';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Grid from '@mui/material/Grid';
+import styled from '@emotion/styled';
+import Slideshow from '../../components/organisms/slideshow';
+import SigninForm from '../../components/organisms/forms/SigninForm';
 
-const LoginValidationSchema = yup.object({
-  email: yup.string().email('The email is invalid').required('Email is required!'),
-  password: yup.string().required('Password is required!'),
-});
+const PageCenter = styled.div`
+  position: absolute;
+  display: block flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+`;
+
+const Container = styled(Card)`
+  width: min(65rem, 90%);
+  height: content;
+`;
 
 const LoginPage = () => {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [slideShowOn, setSlideShowOn] = useState<boolean>(false);
+
+  useLayoutEffect(() => {
+    const observer = new ResizeObserver((entries) => {
+      for (const entry of entries) {
+        const width = entry.borderBoxSize[0].inlineSize;
+        if (width <= 700) {
+          setSlideShowOn(false);
+        } else {
+          setSlideShowOn(true);
+        }
+      }
+    });
+    if (containerRef.current) observer.observe(containerRef.current);
+
+    return () => observer.disconnect(); // to destroy observer on the container
+  }, [containerRef]);
   return (
-    <div className="page sign-in-page">
-      <Container>
-        <Card className="sign-in-pannel">
-          <Card.Header>
-            <h1>Sign In</h1>
-            <p className="text-muted mb-0">Hi Dude, enjoy here</p>
-          </Card.Header>
-          <Card.Body>
-            <Formik
-              initialValues={{ email: '', password: '', message: '' }}
-              onSubmit={(values, { setFieldError }) => {
-                apis.auth
-                  .signIn(values.email, values.password)
-                  .then((user) => apis.auth.userSignedIn(user))
-                  .catch((error) => {
-                    console.log({ error });
-                    switch (error.code) {
-                      case 'auth/invalid-email':
-                        setFieldError('email', 'email is invalid');
-                        setFieldError('message', error.message);
-                        break;
-                      case 'auth/user-not-found':
-                        setFieldError('email', 'Email not found');
-                        break;
-                      case 'auth/wrong-password':
-                        setFieldError('password', 'Password is incorrect');
-                        break;
-                      case 'auth/too-many-requests':
-                        setFieldError('message', error.message);
-                        break;
-                    }
-                  });
-              }}
-              validationSchema={LoginValidationSchema}
-            >
-              {({ values, errors, touched, handleChange, handleSubmit }) => (
-                <Form onSubmit={handleSubmit} noValidate>
-                  <Form.Text className="text-danger">{errors.message}</Form.Text>
-                  <Form.Group className="mb-3" controlId="formBasicEmail">
-                    <Form.Label>Email address</Form.Label>
-                    <Form.Control
-                      placeholder="Enter email"
-                      name="email"
-                      value={values.email}
-                      onChange={handleChange}
-                      isInvalid={touched.email && !!errors.email}
-                      inputMode="email"
-                      autoComplete="email"
-                    />
-                    <Form.Control.Feedback type="valid">{errors.email}</Form.Control.Feedback>
-                    <Form.Control.Feedback type="invalid">{errors.email}</Form.Control.Feedback>
-                  </Form.Group>
-
-                  <Form.Group className="mb-3" controlId="formBasicPassword">
-                    <Form.Label>Password</Form.Label>
-                    <Form.Control
-                      className=""
-                      type="password"
-                      placeholder="Password"
-                      name="password"
-                      value={values.password}
-                      onChange={handleChange}
-                      isInvalid={touched.password && !!errors.password}
-                    />
-                    {<Form.Control.Feedback type="invalid">{errors.password}</Form.Control.Feedback>}
-                  </Form.Group>
-
-                  <Button variant="primary" className="w-100" type="submit">
-                    Sign In
-                  </Button>
-                </Form>
-              )}
-            </Formik>
-            <Form.Text className="text-muted d-block text-center mt-4">
-              you don&apos;t have account? <Link to="/sign-up">Sign Up</Link>
-            </Form.Text>
-          </Card.Body>
-        </Card>
+    <PageCenter>
+      <Container ref={containerRef}>
+        <CardContent>
+          <Grid container size={12}>
+            {slideShowOn && (
+              <Grid size={6} flex={1}>
+                <Slideshow
+                  interval={5000}
+                  imageSources={['https://picsum.photos/200/300', 'https://picsum.photos/250/300', 'https://picsum.photos/300/200', 'https://picsum.photos/200/200', 'https://picsum.photos/300/300']}
+                />
+              </Grid>
+            )}
+            <Grid size={slideShowOn ? 6 : 12} flex={1}>
+              <SigninForm />
+            </Grid>
+          </Grid>
+        </CardContent>
       </Container>
-    </div>
+    </PageCenter>
   );
 };
 

@@ -5,7 +5,7 @@ import { mainTheme } from '../src/themes';
 const preview: Preview = {
   decorators: [
     (Story) => (
-      <ThemeProvider theme={mainTheme} defaultMode="light">
+      <ThemeProvider theme={mainTheme} defaultMode="dark">
         <Story />
       </ThemeProvider>
     ),

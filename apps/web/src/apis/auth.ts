@@ -3,7 +3,7 @@ import firebase from '../firebase';
 import actions from '../redux/actions';
 import { UserType } from '../redux/reducers/userReducer';
 import { store } from '../redux/store';
-import router from '../router';
+// import router from '../router';
 
 export const signIn = (email: string, password: string): Promise<UserType> => {
   return firebase.utils.auth.signInWithEmailAndPassword(email, password);
@@ -11,7 +11,7 @@ export const signIn = (email: string, password: string): Promise<UserType> => {
 
 export const userSignedIn = (user: UserType) => {
   store.dispatch(actions.userActions.setCurrentUser(user));
-  router.navigate('/insert');
+  // router.navigate('/insert');
 };
 
 export const userSignedOut = () => {
@@ -19,7 +19,7 @@ export const userSignedOut = () => {
     .signOut()
     .then(() => {
       store.dispatch(actions.userActions.setCurrentUser(null));
-      router.navigate('/sign-in');
+      // router.navigate('/sign-in');
     })
     .catch((reason) => {
       console.log({ reason });
@@ -31,7 +31,7 @@ export const alwaysCheckTheUserAuthStatus = () => {
     console.warn('Auth State Listener', user);
     if (!user) {
       store.dispatch(actions.userActions.setCurrentUser(null));
-      router.navigate('/sign-in');
+      // router.navigate('/sign-in');
     } else {
       store.dispatch(actions.userActions.setCurrentUser(user.toJSON() as UserType));
     }
